@@ -4,7 +4,7 @@
 
 ## التحميل
 
-[حمّل برنامج التوصيل (أندرويد)](https://github.com/MustafaMansourh/almanan-download/releases/latest/download/almanan-delivery.apk)
+[حمّل برنامج التوصيل (أندرويد)](https://github.com/MustafaMansourh/almanan-download/raw/main/almanan-delivery.apk)
 
 بعد التحميل افتح الملف واضغط **تثبيت**. لو الموبايل سألك عن التثبيت من مصدر غير معروف، اسمح بيه.
 
